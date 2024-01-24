@@ -1,4 +1,4 @@
-##Progress
+## Progress
 ### Week 1
 1. Implemented Prim's and Kruskal's
 2. Prim's and Kruskal doesnt give MBST verified and validated

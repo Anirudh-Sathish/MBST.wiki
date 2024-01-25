@@ -1,8 +1,8 @@
 ### Example 1
-Vertex 1 : (2, 3) (3, 5) 
-Vertex 2 : (1, 3) (3, 2) (4, 7) 
-Vertex 3 : (1, 5) (2, 2) 
-Vertex 4 : (2, 7)
+Vertex 1 : (2, 3) (3, 5)  
+Vertex 2 : (1, 3) (3, 2) (4, 7)  
+Vertex 3 : (1, 5) (2, 2)   
+Vertex 4 : (2, 7)  
 Brute MBST
 Edge: 2-1 Weight: 3
 Edge: 3-2 Weight: 2

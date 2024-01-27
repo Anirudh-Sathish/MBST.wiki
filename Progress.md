@@ -7,3 +7,4 @@
 4. Implemented brute force to get MBST
 5. Obtained approximation ratio ( predicted/optimal)
 6. Implemented approximation ratio for jaggery for few examples
+7. Fixed error in brute force mbst

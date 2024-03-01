@@ -11,3 +11,5 @@
 ### Week 3
 8. Read minimum spanning tree from CLRS
 9. Practiced Proofs from there
+### Week 4 -7
+10. Algorithmic development

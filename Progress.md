@@ -4,12 +4,29 @@
 2. Prim's and Kruskal doesnt give MBST verified and validated
 3. Implemented Jaggery algorithm which gives BST (binary spanning tree), but not neccesarily minimum
 ### Week 2
-4. Implemented brute force to get MBST
-5. Obtained approximation ratio ( predicted/optimal)
-6. Implemented approximation ratio for jaggery for few examples
-7. Fixed error in brute force mbst
+1. Implemented brute force to get MBST
+2. Obtained approximation ratio ( predicted/optimal)
+3. Implemented approximation ratio for jaggery for few examples
+4. Fixed error in brute force mbst
 ### Week 3
-8. Read minimum spanning tree from CLRS
-9. Practiced Proofs from there
-### Week 4 -7
-10. Algorithmic development
+1. Read minimum spanning tree from CLRS
+2. Practiced Proofs from there
+3. Looked into properties of interval graphs
+4. Literature Survey on MBST
+### Week 4
+1. Looked into properties of maximal clique ordering
+2. Implemented an algorithm to solve the problem using the cases
+### Week 5 
+1. Handled edge cases of algorithm
+2. Try to solve the problem for special weight case of 1-2
+3. Literature Survey on polynomial algorithms in interval graphs
+### Week 6
+1. Better implementation of the algorithm handling for the newly observed edge cases
+2. Look into other properties of interval graphs
+### Week 7
+1. Proper interval graphs
+2. Implementation of algorithm on proper interval graphs
+### Week 8
+1. Proof attempt
+2. Mid review Report
+

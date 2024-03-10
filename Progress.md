@@ -18,11 +18,13 @@
 2. Implemented an algorithm to solve the problem using the cases
 ### Week 5 
 1. Handled edge cases of algorithm
-2. Try to solve the problem for special weight case of 1-2
-3. Literature Survey on polynomial algorithms in interval graphs
+2. Solved the issue of common edge across cliques, by breaking the largest edge in the cycle 
+3. Try to solve the problem for special weight case of 1-2
+4. Literature Survey on polynomial algorithms in interval graphs
 ### Week 6
 1. Better implementation of the algorithm handling for the newly observed edge cases
-2. Look into other properties of interval graphs
+2. Identified issue leading to non connectivity in the algorithm, implemented a common vertex first strategy to deal with the same
+3. Look into other properties of interval graphs(AT-free)
 ### Week 7
 1. Proper interval graphs
 2. Implementation of algorithm on proper interval graphs

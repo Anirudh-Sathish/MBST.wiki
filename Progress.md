@@ -36,7 +36,7 @@
 1. Optimise the algorithm
 
 ### Week 10
-1. Read up on more graph theory concepts
+1. Read up on proof methods for graphs
 2. Optimise the algorithm
 
 ### Week 11
@@ -44,6 +44,7 @@
 
 ### Week 12
 1. Attempt Proof for Proper Interval Graphs
+2. Literature review for proving techniques
 
 ### Week 13 
 1. Attempt Proof for Interval Graphs

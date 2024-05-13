@@ -32,3 +32,28 @@
 1. Proof attempt
 2. Mid review Report
 
+### Week 9
+1. Optimise the algorithm
+
+### Week 10
+1. Read up on more graph theory concepts
+2. Optimise the algorithm
+
+### Week 11
+1. Attempt Proof for Proper Interval Graphs
+
+### Week 12
+1. Attempt Proof for Proper Interval Graphs
+
+### Week 13 
+1. Attempt Proof for Interval Graphs
+
+### Week 14
+1. Formalise the proof
+
+### Week 15
+1. Attempt to extend to circular arc graphs
+
+### Week 16
+1. Final review report
+
